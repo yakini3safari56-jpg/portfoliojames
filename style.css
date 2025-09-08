@@ -1,0 +1,160 @@
+
+
+/*STYLES GLOBALE*/
+
+/* Menu Navigation et general*/
+  * {margin: 0; padding: 0; box-sizing: border-box;    }
+  head{color: white;    padding: 20px;  border-radius: 8px;  margin-bottom: 20px;}
+
+  body{box-sizing: border-box; width: 95%; min-height: 100%; padding: 20px; font-family: 'Times New Roman', Times, serif;
+       line-height: 1.5;  margin: 0 auto;	font-size: 1.2rem;  line-height: 1.7;	color: #333;	background-color: #EEE;}
+
+
+  footer{font-size: 22px; margin: auto auto ; color: black;    text-align: center;  padding: 20px; 
+     border-radius: 8px;  margin-bottom: 20px;}
+
+nav { background: #3d62a5;  padding: 5px;}
+
+nav ol {    list-style: none;  display: flex;  font-size: 16px;  font-family: 'Times New Roman', Times, serif;
+            font-weight: lighter;  justify-content: center;  gap: 50px;}
+
+nav ol ul{  list-style: none;  display: flex;  font-size: 16px;  font-family: 'Times New Roman', Times, serif;
+            font-weight: lighter;  justify-content: center;  }
+
+nav a {  font-size: 18px;  font-family: 'Times New Roman', Times, serif;  text-decoration: none;
+        color: rgb(252, 253, 250);  font-weight: bold;  transition: color 0.3s;}
+
+nav a:hover {  color: rgb(3, 36, 184);}
+.monnom{  font-size: 28px;  font-family: Verdana, Geneva, Tahoma, sans-serif;  font-weight: bold;  text-align: left;
+          margin: 10px;  padding: 5px;  color: #25D366;   text-shadow: -3px -3px 0 rgb(8, 1, 70), 2px -2px 0 rgb(4, 3, 83), -3px  2px 0 rgb(3, 2, 75),
+            2px  2px 0 rgb(2, 3, 75);}
+
+            /*STYLES ADAPTATION DES DIFF ECRA*/
+
+
+/* Tablette */
+@media (max-width: 768px) {  body { font-size: 16px;  }}
+
+/* Téléphone */
+@media (max-width: 480px) {  body {    font-size: 14px;  }}
+
+.contenu{ display: block;}
+
+.dives{ flex: 1 1 300px; padding: 20px; background: rgb(247, 248, 248); border-radius: 8px; text-align: center;}
+section{  margin-bottom: 40px;}
+h2{color: #2e2d2d; margin: 0 auto;}
+h3{color: #0743b4;margin: 1%; text-align: center; font-family:Georgia, 'Times New Roman', Times, serif; font-size: 33px; padding: 20px;}
+h4{font-size: 26px; margin-bottom: 1% ; border-bottom: 100dvh; margin-top: 3dvh; color: rgb(238, 233, 233);
+   background: #707c94; text-align: center; }
+
+h5{text-align: center; font-size: 1.3rem ;}
+p{margin: 1%;}
+span{  color: #3eb2e0; font-weight: bold;}
+
+
+/*lES DIFFERENTE DE TYPES DE STYLES SPECIFIQUES*/
+
+/*ACCUEIL STYLE*/
+
+.accueil{  float:left; display: block; margin: 1%; background-color: white;}
+.photoaccueil img{  width: 320px;  height: 300px;  border-radius: 20%;}
+.webphoto{  float: left; border: none;	display: flex;	margin-left: 1%; margin: 0.5%;}
+.divaccueil{display: right; box-sizing: border-box;	text-align: left; 	}
+
+/*styles des resumes de cours*/
+.resumecours{float: flex; margin-left: 170px; margin-right: 25px; }
+.resumecours p{ font-size: 22px; line-height: 1;}
+.resumecours span{ font-weight: bold; color: red;}
+/*mes projets*/
+.ledossier{ background-color: #07e2d7; font-size:38px ;}
+
+/*STYLE A PROPOS */
+.divapropos{ display: flex; align-items: center; gap: 35px;}
+.textapropos{ text-align: justify;}
+.textapropos strong{  background-color: #fdd007; font-size: 30px; text-align: center;}
+
+/*.divaccueil img { width: 250px; height: auto; border-radius: 10px; }*/
+
+/*PHOTO DE PROFIL*/
+
+.maphoto{text-align: right;  margin: 40px 0;  margin-top: 60px;  }
+
+.maphoto img { width: 300px; height: 300px; border-radius: 50%;  object-fit: cover;
+   margin-right: 50px; border: 4px solid #3eb2e0; box-shadow: 0 4px 10px rgba(2, 80, 12, 0.3); }
+
+/* POUR LA SECTION MES PROJET*/
+
+/*.sectionexperience h3{  color: #052c6e;  text-align: center;  font-family:Georgia, 'Times New Roman', Times, serif;  font-size: 26px;
+}*/
+.divexperience{ display: flex;  gap: 50px; align-items: center;text-align: center;  }
+.divexpe p{color: black; text-align: center; background-color: #a3a1a1; border-radius: 25px;}
+.divexpe a{ background-color: #000000; color: white; font-size: 30px;}
+.divexpe a:hover{ color: #030a6d;}
+
+
+
+/*POUR TOUT LE FORMULAIRE DE BAT DE BAGE*/
+.sectionfooter{  font-family: 'Times New Roman', Times, serif;  background: #0c0c0c;  display: flex;  
+                justify-content: center;  align-items: center;}
+                
+.pied_signature{ display: flex; gap: 500px; font-size: 18px;}
+
+/*Pour tout le formulaire*/
+.classeformulaire h4{text-align: center;  font-size: 22px;  background: none;}
+.classeformulaire {  padding: 10px; color: white;  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);   position: relative;}
+.classeformulaire input{  text-align: left;}
+
+
+/* mettre le nom et le prénom sur meme ligne*/
+.aligner {display: flex;  gap: 1px;}
+/* espace entre les labels et les input*/
+
+label {  display: inline-block;  width: 40px; color: #a19e9e;  }
+input {  margin-left: 80px; }
+
+/*styles des champs nom et prenom */
+.classenom,.classeprénom{font-size: 28px;display:inline-flex; margin-right: 50px;flex: 4;margin-bottom: 15px;font-weight: bold; margin-left: 0.15px;}
+.classenom input,.classsenom textarea {padding: 10px; width: 250px; border: 1px solid #3eb2e0; border-radius: 6px;  resize: none; }
+.classeprénom input,.classseprénom textarea {padding: 10px;  border: 1px solid #3eb2e0; border-radius: 6px;  resize: none; width: 250px;}
+
+  /* style de la zone objeobjet*/
+.classeobjet {  font-family: 'Times New Roman', Times, serif;  font-weight: bold;  position: relative;  display:inline-flex;
+              flex: 4;  border-radius: 8px;  margin-bottom: 8px;  font-weight: bold;  font-size: 28px;}
+
+.classeobjet input,.classeobjet textarea{font-weight: bold;border: 1px solid #3eb2e0;  border-radius: 6px;padding: 5px;  resize: none; width: 700px;}
+
+
+/* Zone Commentaire avec bouton aligné */
+/* pour la classe commentaire tableau de saise*/
+.classecommentaire {font-family: 'Times New Roman', Times, serif;font-size: 28px;font-weight: bold; }
+.classecommentaire input,.classecommentaire textarea{padding: 8px; width: 780px; height: 250px; border: 1px solid #3eb2e0;
+                                 border-radius: 6px; text-align: left; text-size-adjust: 22px;}
+
+/**pour le bouton envoyer*/
+.envoyer {background: #3eb2e0; color: rgb(248, 247, 247); border: 1px solid white; border-radius: 6px; cursor: pointer;
+          font-size: 28px; font-family: Arial, Helvetica, sans-serif;  font-weight: bold; display:block; place-items: center;
+          padding: 8px 16px; margin: 20px auto;}
+
+.envoyer:hover {  background: #520552;}
+
+/* Notification */
+.confirmation { display: none; background: #4d0202; color: white;  padding: 12px; border-radius: 6px; text-align: left; margin-top: 15px;}
+
+/*STYLES PUR LA PARTIE COMPETANCES*/
+
+/*styles disposition*/
+.competaligner{ display: flex;  gap: 36%; text-align: center; margin-left: 6%; margin-right: 3%;}
+.competences{text-align: center;  border-radius: 2%; width: 200; }
+.competences h5{ display:flex; font-size: 18px;  color : black; text-align: center;
+    margin-bottom: 10px; margin-top: 22px; }
+
+/*.aligner{display: flex;  gap: 30%;  padding: 8px 16px; margin: 20px auto; }*/
+
+.nom_option {    font-weight: bold; margin-bottom: 1%;  }
+
+.option { text-align: left; font-size: 14px;}
+
+.progress-barre { width: 200%;background-color: #c4c0c0; border-radius: 20px; overflow: hidden;  }
+
+.progress { height: 20px;background-color: #3da5b3; width: 0%; border-radius: 20px; text-align: left;
+            color: rgb(7, 235, 235);  line-height: 10px; padding-right: 5px; transition: width 1s ease-in-out;}
